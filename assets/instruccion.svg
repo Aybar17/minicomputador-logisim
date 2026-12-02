@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Formato de instrucción de 16 bits: OpCode, RegDest, RegSrc1, RegSrc2, bits sin uso y Address. Ejemplo 0x0D80, add R3, R1, R2">
+<rect width="1200" height="300" rx="16" fill="#0b0b0b"/>
+<text x="48" y="56" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f2f2f2" text-anchor="start" >Formato de instrucción</text>
+<text x="48" y="84" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#a0a0a0" text-anchor="start" >16 bits. Ejemplo: 0x0D80 = add R3, R1, R2</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="107.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="135.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="135.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >15</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="169.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="197.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="197.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >14</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="231.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="259.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="259.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >13</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="293.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="321.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="321.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >12</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="355.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="383.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >1</text>
+<text x="383.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >11</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="417.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="445.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >1</text>
+<text x="445.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >10</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="479.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="507.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="507.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >9</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="541.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="569.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >1</text>
+<text x="569.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >8</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="603.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="631.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >1</text>
+<text x="631.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >7</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="665.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="693.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="693.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >6</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="727.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="755.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="755.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >5</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="789.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="817.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="817.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >4</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="851.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="879.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="879.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >3</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="913.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="941.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="941.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >2</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="975.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="1003.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="1003.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >1</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1037.0" y="130" width="56" height="56" rx="8"/></g>
+<text x="1065.0" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="22" font-weight="600" fill="#f2f2f2" text-anchor="middle" >0</text>
+<text x="1065.0" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5a5a5a" text-anchor="middle" >0</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M110.0 200 v8 H346.0 v-8"/><line x1="228.0" y1="208" x2="228.0" y2="220"/></g>
+<text x="228.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >OpCode</text>
+<text x="228.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >qué hacer</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M358.0 200 v8 H470.0 v-8"/><line x1="414.0" y1="208" x2="414.0" y2="220"/></g>
+<text x="414.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >RegDest</text>
+<text x="414.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >dónde guardar</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M482.0 200 v8 H594.0 v-8"/><line x1="538.0" y1="208" x2="538.0" y2="220"/></g>
+<text x="538.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >RegSrc1</text>
+<text x="538.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >operando 1</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M606.0 200 v8 H718.0 v-8"/><line x1="662.0" y1="208" x2="662.0" y2="220"/></g>
+<text x="662.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >RegSrc2</text>
+<text x="662.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >operando 2</text>
+<g fill="none" stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M730.0 200 v8 H966.0 v-8"/><line x1="848.0" y1="208" x2="848.0" y2="220"/></g>
+<text x="848.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#5a5a5a" text-anchor="middle" >—</text>
+<text x="848.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >sin uso</text>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M978.0 200 v8 H1090.0 v-8"/><line x1="1034.0" y1="208" x2="1034.0" y2="220"/></g>
+<text x="1034.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >Address</text>
+<text x="1034.0" y="262" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#a0a0a0" text-anchor="middle" >posición RAM</text>
+</svg>
