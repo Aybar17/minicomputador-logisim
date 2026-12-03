@@ -1,38 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Programa de ejemplo: load R1 M0, load R2 M1, add R3 R1 R2, store R3 M2. Resultado M2 igual a 27">
-<rect width="1200" height="400" rx="16" fill="#0b0b0b"/>
-<text x="48" y="56" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f2f2f2" text-anchor="start" >Programa de ejemplo: 12 + 15</text>
-<text x="48" y="84" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#a0a0a0" text-anchor="start" >La RAM empieza con M0 = 12 y M1 = 15. Cada ciclo de reloj ejecuta una instrucción.</text>
-<text x="80" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start" >PC</text>
-<text x="190" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start" >Instrucción</text>
-<text x="380" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start" >Significa</text>
-<text x="720" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start" >Resultado</text>
-<g fill="none" stroke="#5a5a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="130" width="1104" height="48" rx="10"/></g>
-<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="92" cy="154" r="15"/></g>
-<text x="92" y="159" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >0</text>
-<text x="190" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >0x4400</text>
-<text x="380" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start" >load  R1, M0</text>
-<text x="720" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >R1 ← 12</text>
-<rect x="860" y="146" width="108" height="16" rx="4" fill="#5a5a5a"/>
-<g fill="none" stroke="#5a5a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="188" width="1104" height="48" rx="10"/></g>
-<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="92" cy="212" r="15"/></g>
-<text x="92" y="217" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >1</text>
-<text x="190" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >0x4801</text>
-<text x="380" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start" >load  R2, M1</text>
-<text x="720" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >R2 ← 15</text>
-<rect x="860" y="204" width="135" height="16" rx="4" fill="#5a5a5a"/>
-<g fill="none" stroke="#5a5a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="246" width="1104" height="48" rx="10"/></g>
-<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="92" cy="270" r="15"/></g>
-<text x="92" y="275" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >2</text>
-<text x="190" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >0x0D80</text>
-<text x="380" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start" >add   R3, R1, R2</text>
-<text x="720" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >R3 ← 27</text>
-<rect x="860" y="262" width="243" height="16" rx="4" fill="#f2f2f2"/>
-<g fill="none" stroke="#5a5a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="304" width="1104" height="48" rx="10"/></g>
-<g fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="92" cy="328" r="15"/></g>
-<text x="92" y="333" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle" >3</text>
-<text x="190" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >0x5302</text>
-<text x="380" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start" >store R3, M2</text>
-<text x="720" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start" >M2 ← 27</text>
-<rect x="860" y="320" width="243" height="16" rx="4" fill="#f2f2f2"/>
-<text x="48" y="388" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#a0a0a0" text-anchor="start" >Resultado: M2 = 0x1B (27). Después el PC vuelve a 0 y el programa se repite.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Programa de ejemplo: load R1 M0, load R2 M1, add R3 R1 R2, store R3 M2. Resultado M2 igual a 27">
+<rect width="1200" height="420" rx="16" fill="#0b0b0b"/>
+<text x="48" y="56" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f2f2f2" text-anchor="start">Programa de ejemplo: 12 + 15</text>
+<text x="48" y="84" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#a0a0a0" text-anchor="start">M0 y M1 son las entradas WM0 = 12 y WM1 = 15. En cada flanco de subida del reloj se ejecuta una instrucción.</text>
+<text x="80" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="middle">PC</text>
+<text x="150" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Instrucción</text>
+<text x="740" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Significa</text>
+<text x="960" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Resultado</text>
+<text x="270" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">OpCode</text>
+<text x="332" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Dest</text>
+<text x="374" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Src1</text>
+<text x="416" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Src2</text>
+<text x="458" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5a5a5a" text-anchor="start">Address</text>
+<rect x="48" y="130" width="1104" height="48" rx="10" fill="none" stroke="#5a5a5a" stroke-width="1.4"/>
+<circle cx="80" cy="154" r="15" fill="none" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="80" y="159" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle">0</text>
+<text x="150" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">0x4400</text>
+<text x="270" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">0100</text>
+<text x="332" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">01</text>
+<text x="374" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="416" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="458" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">000000</text>
+<text x="740" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">load  R1, M0</text>
+<text x="960" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">R1 ← 12</text>
+<rect x="48" y="188" width="1104" height="48" rx="10" fill="none" stroke="#5a5a5a" stroke-width="1.4"/>
+<circle cx="80" cy="212" r="15" fill="none" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="80" y="217" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle">1</text>
+<text x="150" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">0x4801</text>
+<text x="270" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">0100</text>
+<text x="332" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">10</text>
+<text x="374" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="416" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="458" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">000001</text>
+<text x="740" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">load  R2, M1</text>
+<text x="960" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">R2 ← 15</text>
+<rect x="48" y="246" width="1104" height="48" rx="10" fill="none" stroke="#5a5a5a" stroke-width="1.4"/>
+<circle cx="80" cy="270" r="15" fill="none" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="80" y="275" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle">2</text>
+<text x="150" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">0x0D80</text>
+<text x="270" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">0000</text>
+<text x="332" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">11</text>
+<text x="374" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">01</text>
+<text x="416" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">10</text>
+<text x="458" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">000000</text>
+<text x="740" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">add   R3, R1, R2</text>
+<text x="960" y="276" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">R3 ← 27</text>
+<rect x="48" y="304" width="1104" height="48" rx="10" fill="none" stroke="#5a5a5a" stroke-width="1.4"/>
+<circle cx="80" cy="328" r="15" fill="none" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="80" y="333" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#f2f2f2" text-anchor="middle">3</text>
+<text x="150" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">0x5302</text>
+<text x="270" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">0101</text>
+<text x="332" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="374" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">11</text>
+<text x="416" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#4a4a4a" text-anchor="start">00</text>
+<text x="458" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">000010</text>
+<text x="740" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="start">store R3, M2</text>
+<text x="960" y="334" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#f2f2f2" text-anchor="start">M2 ← 27</text>
+<text x="48" y="384" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#a0a0a0" text-anchor="start">En gris, los campos que esa instrucción no usa. Al final, M2 = 0x1B (27).</text>
+<text x="48" y="406" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#a0a0a0" text-anchor="start">El contador de programa es un registro de 8 bits, pero a la ROM solo llegan sus 2 bits bajos: después de la instrucción 3 se vuelve a leer la 0.</text>
 </svg>
